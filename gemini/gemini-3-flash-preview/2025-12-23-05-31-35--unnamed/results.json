@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "count": 1,
+    "pass": 0,
+    "rejected": 0
+  },
+  "results": [
+    {
+      "testdir": "/benchmarks/2025-12-23-05-31-35--unnamed/cat/01/e0/01e00b16c9b1efdb098c1134b0ff75642fc957fdfcff2e6f9e69b319dd237a7e",
+      "testcase": "01e00b16c9b1efdb098c1134b0ff75642fc957fdfcff2e6f9e69b319dd237a7e",
+      "model": "gemini/gemini-3-flash-preview",
+      "edit_format": "diff",
+      "tests_outcomes": [
+        false,
+        false
+      ],
+      "cost": 0.00437435,
+      "duration": 6.0401225090026855,
+      "test_timeouts": 0,
+      "commit_hash": "28dfc22-dirty",
+      "num_error_outputs": 0,
+      "num_user_asks": 0,
+      "num_exhausted_context_windows": 0,
+      "num_malformed_responses": 0,
+      "syntax_errors": 0,
+      "indentation_errors": 0,
+      "lazy_comments": 0,
+      "reasoning_effort": null,
+      "prompt_tokens": 6508,
+      "completion_tokens": 673,
+      "thinking_tokens": null,
+      "map_tokens": null,
+      "chat_hashes": [
+        [
+          "7d9f875b1b9c3974408c5d8005486a862b05b52c",
+          "807da2bdd46cb0c233cc034f835fc009e86fe0ae"
+        ],
+        [
+          "7d9f875b1b9c3974408c5d8005486a862b05b52c",
+          "2371be7069ba219286134b0760cd435a35f72663"
+        ]
+      ],
+      "cat_uuid": "f35f009f-66e3-411d-a00b-638101ab26c1",
+      "cat_hash": "01e00b16c9b1efdb098c1134b0ff75642fc957fdfcff2e6f9e69b319dd237a7e",
+      "run_relative_path": "cat/01/e0/01e00b16c9b1efdb098c1134b0ff75642fc957fdfcff2e6f9e69b319dd237a7e"
+    }
+  ]
+}
